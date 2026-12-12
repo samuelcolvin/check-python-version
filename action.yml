@@ -34,7 +34,6 @@ runs:
     - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
       with:
         enable-cache: true
-        python-version: 3.13
     - run: '"$GITHUB_ACTION_PATH/check-python-version.py"'
       id: check-python-version
       shell: bash
