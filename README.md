@@ -25,7 +25,7 @@ jobs:
   deploy:
     steps:
       - ...
-      - uses: samuelcolvin/check-python-version@17d859ba0a6af9ffcaac5c70608fed36ed33e32a # v5.1
+      - uses: samuelcolvin/check-python-version@ad998c9b00aeb4b8cc1958fbd014497b24eade19 # v5.2
         id: check-python-version
         with:
           version_file_path: mypackage/version.py
